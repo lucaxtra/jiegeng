@@ -733,7 +733,10 @@ function showEnding(key){
  $('truth-open').hidden=!earnedTruth(key);
  ending.hidden=false;
  if(foundLinks.size && (key==='ne'||key==='ce')) window.shenVoice(key==='ne'?'N13_0':'N14_0');
- if(key==='te' && !missingDirections(attached).length && foodStats.共谋!==1) window.shenVoice('N15_0');
+ if(key==='te'){
+   if(missingDirections(attached).length) window.shenVoice('N31_1');
+   else if(foodStats.共谋!==1) window.shenVoice('N15_0');
+ }
  ending.scrollTop=0;
 }
 for(const button of judgement.querySelectorAll('[data-accuse]')){

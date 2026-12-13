@@ -58,9 +58,9 @@ async function play(){
  cg.style.transition='opacity 3s ease';cg.style.opacity='.45';
  await wait(2400);show(get('aside'));
  for(const [i,line] of thoughts.entries()){
-   const clip=[null, "N21_0", "N21_1", "N21_2", "N21_3"][i];
+   const clip=["N31_0", "N21_0", "N21_1", "N21_2", "N21_3"][i];
    if(clip && parent!==window) parent.postMessage("narrate:"+clip,"*");
-   voice.textContent=line;show(voice);await wait([4300, 6650, 8380, 5370, 4100][i]);
+   voice.textContent=line;show(voice);await wait([5150, 6650, 8380, 5370, 4100][i]);
    hide(voice);await wait(1250);
  }
  hide(get('aside'));cg.style.transition='opacity 2.6s';cg.style.opacity='.22';await wait(1700);show(get('footer'));
