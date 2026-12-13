@@ -67,7 +67,7 @@ function chatRow([name,text]){
     if(sticker)bubble.classList.add('sticker')
     img.alt=selfie?'沈以的照片':sticker?(stickerLabels[text.split('/').pop()]||'表情包'):name+'的餐盘'
     img.onload=()=>{if(log.contains(img))scrollEnd()}
-    img.src=selfie?'沈以.png':text.slice(1)
+    img.src=selfie?'沈以.webp':text.slice(1)
     bubble.append(img)
   }else if(text==='__STICKER__'){
     bubble.classList.add('sticker')

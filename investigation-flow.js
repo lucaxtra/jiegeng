@@ -684,6 +684,7 @@ function earnedTruth(key){
  return key==='he'&&foundLinks.size===linkRules.length&&collectedEvidence.has('E09');
 }
 function playEndingFilm(key){
+ window.prepareEndingVoice?.(key);
  const next=$('final-next');
  next.hidden=true;
  const film=document.createElement('iframe');
