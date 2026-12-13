@@ -1,0 +1,215 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<link rel="stylesheet" href="investigation-tools.css">
+<link rel="stylesheet" href="game.css"><title>接梗 · 单人版 v1.4</title>
+<section class="prologue" id="prologue" aria-label="倒叙序幕"><div class="prologue-caption" id="prologue-caption">9 月 18 日，17:20。<br>雨停了。她交完表了。<br><small>点亮光，查看桌上的纸</small></div><button class="prologue-paper-spot" id="prologue-paper" type="button" aria-label="查看桌上的纸"></button><div class="prologue-form-screen" id="prologue-form-screen"><div class="prologue-form-image"><img src="application-form.png" alt="江梨已签名的申请表"><div class="prologue-form-print"><h2>退宿申请表</h2><div class="prologue-form-row"><span>姓名：江梨</span><span>申请日期：9 月 18 日</span></div>
+<div class="prologue-form-row"><span>申请事项：退宿</span></div><p>本人申请办理退宿手续。</p><p class="prologue-form-sign">申请人签名：</p></div></div>
+<div class="prologue-hint">点击任意位置继续　›</div></div>
+<div class="prologue-dim" id="prologue-dim"></div><img class="prologue-person" id="prologue-person" src="沈以.png" alt="沈以"><div class="prologue-dialogue" id="prologue-dialogue"><div class="intro-speaker" id="prologue-speaker">沈以（内心）</div>
+<div class="intro-text" id="prologue-text"></div>
+<div class="tap-tip">点击任意处继续　›</div></div>
+<div class="prologue-phone" id="prologue-phone"><div class="phone-status"><span>17:20</span><span>●●●　Wi‑Fi　▰</span></div>
+<div class="prologue-lock" id="prologue-lock"><div class="lock-time">17:20</div>
+<div class="lock-date">9 月 18 日 · 雨后</div>
+<div class="lock-notice" id="prologue-lock-notice"><small>微信　刚刚</small><strong>一条新消息</strong><p>日常速通群（5）</p></div></div>
+<div class="prologue-chat-screen" id="prologue-chat-screen"><div class="chat-head"><span></span><span>日常速通群（5）</span><span class="head-menu">···</span></div>
+<div class="chat-log" id="prologue-chat-log"><div class="chat-time">9月18日 周三 17:20</div></div>
+<div class="phone-input prologue-input"><span>发送消息…</span></div></div>
+<div class="prologue-profile" id="prologue-profile"><div class="prologue-profile-nav"><button type="button" id="prologue-profile-back" class="prologue-back" aria-label="返回群聊">‹</button><span>朋友圈</span><span>···</span></div>
+<div class="prologue-moments"><div class="prologue-moments-cover"><span class="prologue-cover-label">朋友圈</span><div class="prologue-cover-identity"><div class="prologue-cover-name"><b>江梨</b><small>别麻烦别人。</small></div>
+<div class="prologue-profile-avatar">梨</div></div></div>
+<div class="prologue-moment"><div class="prologue-profile-avatar">梨</div>
+<div class="prologue-moment-body"><b>江梨</b><div class="prologue-screenshot" id="prologue-screenshot" role="button" tabindex="0" aria-label="查看朋友圈里的聊天截图"><div class="prologue-shot-header">聊天记录</div>
+<div class="prologue-shot-message"><span class="prologue-shot-crop"></span><span>她是不是有点太敏感了 🙂</span></div></div><small>今天 17:08</small></div></div></div></div>
+<div class="prologue-image-view" id="prologue-image-view" hidden><div class="prologue-screenshot prologue-screenshot-large"><div class="prologue-shot-header">聊天记录</div>
+<div class="prologue-shot-message"><span class="prologue-shot-crop"></span><span>她是不是有点太敏感了 🙂</span></div></div><small>点击任意位置返回朋友圈</small></div>
+<div class="prologue-toast" id="prologue-toast"><span class="toast-mark">微</span><span class="toast-copy"><b>江梨</b><small>你也觉得是我太敏…</small></span><span class="toast-app">昨天</span></div></div>
+<div class="prologue-black" id="prologue-black"></div></section>
+<section class="splash" id="splash" aria-label="游戏开屏"><div class="splash-content"><small>日常速通群 · 互动故事</small><h1>接梗</h1><p>展示结束以后，故事才刚开始。</p><p class="splash-hint">你刚转进这个专业，被拉进一个热热闹闹的班级群。有人说，上学期有个女生，被这群人的玩笑开到转了宿舍。<br>有的人是串着玩，有的人，是故意串。<br>笑归笑——看清楚每一个人。</p><div class="splash-actions"><button id="start" type="button">开始探索</button><button id="act-open" class="secondary" type="button">选择章节</button><button id="chapter-open" type="button" class="secondary">结局收集</button></div></div></section>
+<section class="intro" id="intro" aria-label="开场剧情"><img class="intro-person manager" src="宿管.png" alt=""><img class="intro-person student" src="沈以.png" alt=""><div class="intro-phone" id="intro-phone"><div class="phone-status"><span id="phone-status-time">19:02</span><span>●●●　Wi‑Fi　▰</span></div>
+<div class="phone-lock" id="phone-lock"><div class="lock-time">19:02</div>
+<div class="lock-date">星期五 · 9月6日</div>
+<div class="lock-notice"><small>微信　19:02</small><strong>你已被拉入新群聊</strong><p>宿舍长邀请你加入「日常速通群」</p></div></div>
+<div class="guide-toolbar"><button type="button" id="guide-camera" aria-label="截图"><i aria-hidden="true"></i></button><button type="button" id="guide-records" aria-label="保存记录"><i aria-hidden="true"></i><span id="guide-count" hidden>0</span></button></div>
+<div class="phone-chat" id="phone-chat" hidden><div class="chat-head" id="chat-head"><button class="chat-back" id="chat-back" aria-label="返回联系人"><span>‹</span><b class="unread-badge" id="back-unread" hidden>①</b></button><span id="chat-title">日常速通群（6）</span><span class="head-menu">···</span></div>
+<div class="contacts-list" id="contacts-list" hidden><div class="contacts-label">我的联系人</div><button class="contact-row" id="contact-group"><span class="contact-avatar" style="background:#6e9c78">群</span><span class="contact-info"><b>日常速通群（6）</b><small>查看群聊记录</small></span><span class="contact-unread" id="group-unread" hidden></span></button><button class="contact-row" id="contact-jiangli" hidden><span class="contact-avatar">梨</span><span class="contact-info"><b>江梨</b><small>哈哈潜水分是潜不久的，这个群没人憋得住</small></span><span class="contact-unread" id="contact-unread">1</span></button></div>
+<div class="chat-log" id="chat-log"></div>
+<div class="action-card" id="action-card"><div class="action-head"><span>限时行动</span><span class="action-clock" id="action-clock">10</span></div>
+<div class="action-options"><button type="button" data-choice="photo">发张照片</button><button type="button" data-choice="dive">“刚转来的，先潜水分”</button><button type="button" data-choice="silent">已读不回</button></div></div>
+<div class="phone-input" id="phone-input"><span>发送消息…</span></div>
+<div class="wechat-toast" id="wechat-toast" hidden><span class="toast-mark">微</span><span class="toast-copy"><b>江梨</b><small>哈哈潜水分是潜不久的，这个群没人憋得住</small></span><span class="toast-app">微信</span></div></div></div>
+<div class="intro-dialogue" id="intro-dialogue"><div class="intro-speaker" id="intro-speaker">宿管</div>
+<div class="intro-text" id="intro-text"></div>
+<div class="tap-tip">点击任意处继续　›</div></div>
+<div class="intro-thought" id="intro-thought">沈以（内心）<p>……怎么感觉……似曾相识呢。</p><small>点这里继续　›</small></div>
+<div class="phone-continue" id="phone-continue">点击手机外继续下一场景</div></section>
+<main class="scene">
+  <div class="heading"><small>9 月 18 日</small><h1></h1></div>
+</main>
+<section class="map" id="map"><small id="map-progress"></small><h2 id="map-goal"></h2><div class="places">
+<button data-place="教室">教学楼 · 302 教室<small></small></button>
+<button data-place="食堂">食堂<small></small></button>
+<button data-place="宿舍走廊">宿舍走廊<small></small></button>
+<button data-place="打印店">打印店<small></small></button>
+<button data-place="教务处">教务处<small></small></button>
+<button data-place="图书馆">图书馆<small></small></button></div></section><button class="launcher" id="launch" aria-label="打开手机" hidden>手机</button>
+<script>
+const $=id=>document.getElementById(id);
+const introBeats=[['宿管','沈以，欢迎来到我们专业。我刚刚把你的微信推给你们宿舍长了，她等会儿拉你进你们宿舍群。','manager'],['沈以','谢谢宿管老师。','student']];
+let introIndex=0;
+const chatBeats=[
+['吴迪','新人进来了！！沈以，快爆照！','19:02'],
+['沈以','刚转专业过来，大家多关照。'],
+['顾晏','欢迎欢迎，这群人都挺好说话的。'],
+['宋璐','对的对的 😊'],
+['黎朝','……'],
+['江梨','哈哈欢迎！','19:15'],
+['吴迪','就回一句“多关照”？不行，重来！'],
+['吴迪','快爆照！不爆就发语音清唱哈哈哈哈'],
+['吴迪','@stickers/005.gif'],
+['吴迪','@stickers/018.png'],
+['吴迪','@stickers/267.webp'],
+['吴迪','xswl 我先说好，我墙裂要求'],
+['宋璐','真的假的？！刚来就这样呀'],
+['宋璐','对的对的，发一张嘛 😊'],
+['顾晏','吴迪，别吓新人。'],
+['顾晏','沈以随意就好，不习惯发照，发个表情代替也可以 🙂'],
+['黎朝','。']
+];
+const welcomeBranches={
+ photo:{label:'玩得起',group:[['沈以','__SHENYI_PHOTO__'],['吴迪','可以啊新兄弟！xswl 这滤镜给我也整一个'],['顾晏','欢迎 🙂'],['吴迪','玩得起玩得起，以后就是自己人了']],dm:['你照片拍得挺好的。','别当真，他们就爱起哄。']},
+ dive:{label:'潜水怪',group:[['沈以','刚转来的，先潜水分'],['吴迪','潜水分是吧，孤狼啊哈哈哈'],['吴迪','潜水怪潜水怪'],['顾晏','慢热挺好']],dm:['潜水挺好的，我有时候也想潜水。','别当真，他们就爱起哄。']},
+ silent:{label:'高冷',group:[['吴迪','新人高冷啊'],['顾晏','别催，人家刚来'],['吴迪','高冷哥高冷哥'],['黎朝','乐']],dm:['别怕，吴迪就那样。','你不说话也没关系。']}
+};
+let welcomeLabel='';
+async function beginIntroChat(){
+ lockPhone(false);
+ $('intro-thought').classList.remove('show');
+ canBack=false;
+ openThread(group);
+ const [[name,line,time],...rows]=chatBeats;
+ stamp(group,time);
+ say(group,name,line);
+ await new Promise(resolve=>window.beginNewPlayerGuide(resolve));
+ await messageWait(700);
+ await play(group,rows,text=>Math.max(900,Math.min(1900,Array.from(text).length*52)));
+ canBack=true;
+ back.style.visibility='visible';
+ const choice=await choose(group,$('action-card'),'choice','silent');
+ const branch=welcomeBranches[choice];
+ welcomeLabel=branch.label;
+ if(choice!=='silent')foodStats.接梗值++;
+ if(choice==='dive')foodStats.信任值++;
+ if(choice==='photo')foodStats.共谋++;
+ await play(group,branch.group,()=>950);
+ await notify('dm',branch.dm[0],'19:16');
+ stamp('dm','19:16');
+ await play('dm',branch.dm.map(line=>['江梨',line]),()=>1200);
+ if(choice!=='photo'){
+   await messageWait(1200);
+   await play('dm',[['江梨','我帮你挡一下。']],()=>700);
+   say(group,'江梨','哈哈别怕，吴迪他就那样。大家别催啦，欢迎新人呀！');
+ }
+ const options=$('action-card').querySelector('.action-options');
+ const replies={thanks:'谢谢。',ask:'你刚才是不是打了很久的字？',silent:'不回'};
+ options.replaceChildren(...Object.entries(replies).map(([key,label])=>{
+   const item=button(label);
+   item.dataset.choice=key;
+   return item;
+ }));
+ const answer=await choose('dm',$('action-card'),'choice','silent');
+ if(answer!=='silent'){
+   foodStats.信任值++;
+   say('dm',me,replies[answer]);
+   await messageWait(1100);
+   if(answer==='thanks')say('dm','江梨','早点睡。明天食堂见。');
+   else{
+     foodStats.警觉值++;
+     await play('dm',[['江梨','哈哈没有啊'],['江梨','在找表情包']],()=>1200);
+   }
+ }
+ for(const row of threads.dm.rows){
+   const avatar=row.querySelector('.chat-avatar');
+   if(!avatar||row.classList.contains('self'))continue;
+   avatar.style.cursor='pointer';
+   avatar.dataset.welcomeProfile='true';
+   avatar.setAttribute('aria-label','查看江梨资料');
+ }
+ nextScene(startFoodScene,'点击手机外，继续下一段');
+}
+function startChatSequence(){
+ $('intro-dialogue').style.display='none';
+ for(const person of intro.querySelectorAll('.intro-person'))person.style.opacity='0';
+ $('intro-phone').classList.add('show');
+ lockPhone(true);
+ $('intro-thought').classList.remove('show');
+ const notice=lock.querySelector('.lock-notice');
+ const openInvitation=event=>{
+   event.stopPropagation();
+   advance?.();
+ };
+ notice.addEventListener('click',openInvitation);
+ continueWith(()=>{
+   $('intro-thought').classList.add('show');
+   window.shenVoice('A02');
+   continueWith(()=>{
+     notice.removeEventListener('click',openInvitation);
+     window.shenVoice();
+     beginIntroChat();
+   });
+ });
+}
+function renderIntroBeat(){
+ const [speaker,line,who]=introBeats[introIndex];
+ $('intro-speaker').textContent=speaker;
+ $('intro-text').textContent=line;
+ window.shenVoice(who==='manager' ? 'SG-01' : 'A01');
+ for(const person of intro.querySelectorAll('.intro-person'))person.style.opacity=person.classList.contains(who)?'1':'0';
+ continueWith(()=>{
+   if(++introIndex<introBeats.length)renderIntroBeat();
+   else { window.shenVoice(); startChatSequence(); }
+ });
+}
+$('chat-log').addEventListener('click',e=>{
+ if(!e.target.closest('[data-welcome-profile]')||$('welcome-profile'))return;
+ e.stopPropagation();
+ const profile=$('prologue-profile').cloneNode(true);
+ profile.id='welcome-profile';
+ profile.querySelector('.prologue-moment').remove();
+ const back=profile.querySelector('#prologue-profile-back');
+ back.removeAttribute('id');
+ back.setAttribute('aria-label','返回私聊');
+ profile.style.zIndex='12';
+ profile.classList.add('show');
+ profile.onclick=event=>event.stopPropagation();
+ const close=()=>{
+   profile.remove();
+   $('intro').removeEventListener('click',outside,true);
+ };
+ function outside(event){
+   if(event.target.closest('#intro-phone'))return;
+   event.stopPropagation();
+   close();
+ }
+ back.onclick=close;
+ $('intro').addEventListener('click',outside,true);
+ $('intro-phone').append(profile);
+ back.focus();
+});
+</script>
+<div id="story-controls" role="group" aria-label="剧情控制"><button id="speed-chip" type="button" title="切换剧情倍速 · 点击聊天空白处显示下一条 · 倒计时按实际时间计算">▶ 1x</button></div>
+<script src="shen-voice.js"></script><script src="narration.js"></script>
+<script src="music.js"></script><script src="playback.js"></script>
+<script defer src="new-player-guide.js"></script>
+<script src="notice-interactions.js"></script><dialog class="meal-view" id="meal-view"><div id="meal-viewport"><img id="meal-enlarged" alt="餐盘照片"></div><button type="button" id="meal-close">关闭</button></dialog>
+<script src="chat.js"></script>
+<script src="prologue.js"></script>
+<script src="food-scene.js"></script>
+<script src="assignment-scene.js"></script>
+<script src="night-and-showcase.js"></script>
+<script src="aftermath-scene.js"></script>
+<script src="investigation-flow.js"></script>
+<script src="archaeology-flow.js"></script>
+<script src="scene-investigation.js"></script>
+<script src="evidence-links.js"></script>
+<script src="rewind.js"></script>
+<script src="chapter-select.js"></script></html>

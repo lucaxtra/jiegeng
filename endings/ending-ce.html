@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>接梗 · 哗众取宠</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#283b34;font:18px/1.75 "PingFang SC",sans-serif}
+main{position:fixed;inset:0;display:grid;place-items:center}
+img,section,aside,footer,p{opacity:0;transition:opacity .85s}
+.show{opacity:1}
+img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:68% center;transition:opacity 2.6s}
+section{position:absolute;inset:0;background:linear-gradient(transparent 48%,rgba(19,10,6,.44) 78%,rgba(15,8,5,.78));color:white;text-align:center;font:350 clamp(17px,1.82vw,29px)/1.65 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;letter-spacing:.045em;text-shadow:0 2px 4px #160a04,0 0 12px #160a04cc}
+p{margin:0}
+section p{position:absolute;bottom:max(9%,env(safe-area-inset-bottom));left:5%;width:90%;text-wrap:balance;transition:opacity .5s}
+strong{font-weight:550;color:#ffe2b8}
+aside{position:absolute;width:min(88vw,27em);color:#fff7e8;text-align:center;font:350 clamp(18px,2vw,32px)/1.95 "PingFang SC","Noto Sans CJK SC",sans-serif;letter-spacing:.065em;text-shadow:0 2px 12px #180d06;text-wrap:balance}
+aside p{white-space:pre-line;transition:opacity 1.1s}
+footer{position:absolute;text-align:center;color:#fff9ea;font:clamp(24px,4vw,54px)/1.6 Georgia,"Songti SC",serif;transition:opacity 2s}
+small{display:block;font-size:17px;letter-spacing:.2em;margin-bottom:14px}
+@media(max-width:680px),(max-height:540px){
+section{font-size:17px}
+}
+</style>
+<main>
+<img id="cg" alt="" src="ending-ce.jpg">
+<section>
+<p>你像往常一样在群里拆别人的台，</p>
+<p>但是渐渐的顾晏会选择性地忽视你的消息，</p>
+<p>吴迪和宋璐也不爱和你说话了。</p>
+<p>没有人反驳，也<strong>没有人接梗</strong>。</p>
+<p>群聊停在你的<strong>最后一条消息</strong>上。</p>
+<p>后来你才发现，他们建立了一个<strong>没有你的新群</strong>。</p>
+<p>你赢了每一次争论，却再也没有人和你说话了，</p>
+<p>你只好默默退了群。</p>
+</section>
+<aside><p aria-live="polite"></p></aside>
+<footer><small>达成成就：</small>Clown Ending 【哗众取宠】</footer>
+</main>
+<script>
+const get=s=>document.querySelector(s), wait=ms=>new Promise(done=>setTimeout(done,ms));
+const show=el=>el.classList.add('show'), hide=el=>el.classList.remove('show');
+const thoughts=[
+'“为什么，我像他们一样说话，为什么不理我？”',
+'“为什么不挽留我？”',
+'“难道这不都是开玩笑吗……为什么要骂我是串子。”',
+'“你们……又比我干净到哪呢？”'
+];
+async function play(){
+ const cg=get('#cg'), voice=get('aside p');
+ await cg.decode(); await wait(650); show(cg); await wait(3300);
+ show(get('section'));
+ for(const [i,line] of [...document.querySelectorAll('section p')].entries()){
+   const clip=["N6_0", "N6_1", "N6_2", "N6_3", "N6_4", "N6_5", "N6_6", "N6_7"][i];
+   if(clip && parent!==window) parent.postMessage("narrate:"+clip,"*");
+   show(line); await wait([4750, 5850, 4700, 4250, 3900, 6000, 5780, 3100][i]);
+   hide(line); await wait(i===4?1800:550);
+ }
+ hide(get('section'));
+ cg.style.transition='opacity 3s ease';cg.style.opacity='.45';
+ await wait(2400);show(get('aside'));
+ for(const [i,line] of thoughts.entries()){
+   const clip=["N4_0", "N4_1", "N4_2", "N4_3"][i];
+   if(clip && parent!==window) parent.postMessage("narrate:"+clip,"*");
+   voice.textContent=line;show(voice);await wait([6100, 4050, 6250, 5400][i]);
+   hide(voice);await wait(1250);
+ }
+ hide(get('aside'));cg.style.transition='opacity 2.6s';cg.style.opacity='.22';await wait(1700);show(get('footer'));
+ function finish(){
+   if(parent===window) location.replace('../explore.html');
+   else parent.postMessage('jiegeng:summary','*');
+ }
+ document.body.style.cursor='pointer';
+ let used=false;
+ function proceed(){
+   if(used)return;
+   used=true;
+   document.body.style.cursor='default';
+   finish();
+ }
+ window.addEventListener('click',proceed,{once:true});
+ window.addEventListener('keydown',e=>{
+   if(!e.repeat && (e.key==='Enter'||e.key===' ')){e.preventDefault();proceed()}
+ });
+ 
+}
+play();
+</script>
+</html>
